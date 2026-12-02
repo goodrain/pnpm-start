@@ -128,7 +128,7 @@ func testBuild(t *testing.T, context spec.G, it spec.S) {
 			Expect(reloader.TransformReloadableProcessesCall.Receives.Spec).To(Equal(libreload.ReloadableProcessSpec{
 				IgnorePaths: []string{
 					filepath.Join(workingDir, "some-project-dir", "package.json"),
-					filepath.Join(workingDir, "some-project-dir", "package-lock.json"),
+					filepath.Join(workingDir, "some-project-dir", "pnpm-lock.yaml"),
 					filepath.Join(workingDir, "some-project-dir", "node_modules"),
 				},
 				WatchPaths: []string{filepath.Join(workingDir, "some-project-dir")},
